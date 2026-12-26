@@ -6,7 +6,7 @@ markdown
 # Student Activity Management System
 
 ## Problem Statement
-A college wants to develop a Student Ac
+A college wants to develop a Student Activity Management System
 
 ## Stakeholders
 1. **Student:** Registers on the portal
